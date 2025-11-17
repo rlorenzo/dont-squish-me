@@ -1,0 +1,21 @@
+{
+    "name": "DSM.Gameplay",
+    "rootNamespace": "DSM.Gameplay",
+    "references": [
+        "DSM.Core",
+        "DSM.Networking",
+        "DSM.XR",
+        "Unity.InputSystem",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.Netcode.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

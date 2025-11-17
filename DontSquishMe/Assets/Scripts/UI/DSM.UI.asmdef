@@ -1,0 +1,20 @@
+{
+    "name": "DSM.UI",
+    "rootNamespace": "DSM.UI",
+    "references": [
+        "DSM.Core",
+        "DSM.Gameplay",
+        "DSM.Networking",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
